@@ -1,0 +1,160 @@
+
+body{
+    background-image: url(../images/image1.jpg);
+    background-attachment: fixed;
+}
+
+.heading1 {
+    font-size: 40px;
+    text-align: center;
+    border : 5px solid black;
+    margin-left: 40px;
+    margin-right: 40px;
+    width: 700px;
+}
+.div1{
+    margin: auto;
+    width: 800px;
+    height: 160px;
+    
+    
+
+}
+
+.div1:hover{
+    background-color: rgb(252, 255, 255);
+    border-radius: 20px;
+}
+
+.div2{
+      border : 5px solid #979797; 
+      margin: auto;
+      border-radius: 18px;
+      font-size: 15px;
+      width: 800px;
+      margin-top: 20px; 
+      background-color: #979797;  
+}
+
+h2{
+    font-size: 30px;
+   
+}
+.ul1{
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.card-image{
+    width: 700px;
+    margin: auto;
+    height: 300px;
+    border-radius: 20px;
+    background: url(../images/image.jpg) no-repeat  center ;
+    background-size: cover;
+}
+
+.image2{
+    width: 500px;
+    height: 260px;
+    margin: auto;
+    border-radius: 20px;
+    background: url(../images/image4.jpg) no-repeat fixed  center ;
+    background-size: cover;
+}
+
+.image3{
+    width: 220px;
+    height: 220px;
+    margin: auto;
+    border-radius:50%;
+    background: url(../images/image5.png) no-repeat fixed center ;
+    background-size: cover;
+}
+ .line{
+    width: 520px;
+    height:1px;
+    background-color: black;
+    margin-top: 5px;
+    
+}
+
+.ol1{
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.div3{
+    width: 700px;
+    margin: auto;
+    height: 350px;
+    font-size: 20px;
+    font-weight: 900;
+    border-radius: 20px;
+    background: url(../images/image.jpg) no-repeat  center ;
+    background-size: cover;
+}
+
+.a1{
+    font-size: 40px;
+    font-weight: 900;
+    margin-left: 280px;
+    color: rgb(62, 62, 62);
+}
+
+.inp1{
+    width: 140px;
+    height: 40px;
+    margin-top: 20px;
+    margin-left: 60px;
+    border-radius: 10px;
+ }
+
+ .inp2{
+    width: 140px;
+    height: 40px;
+    margin-top: 20px;
+    margin-left: 60px;
+    border-radius: 10px;
+ }
+  
+ .inp3{
+    width: 140px;
+    height: 40px;
+    margin-top: 20px;
+    margin-left: 60px;
+    border-radius: 10px;
+ }
+
+ .gender{
+    margin-left: 250px;
+    margin-top: 20px;
+ }
+
+ .checkbox1{
+    margin-left: 250px;  
+}
+
+.textarea1{
+    margin-left: 230px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.btn1{
+    background-color: rgb(127, 127, 127);
+    color: white;
+    font-size: 20px;
+    font-weight: 900;
+    width: 100px;
+    height: 50px;
+    margin-left: 250px;
+    margin-top: 35px;
+    border-radius: 10px;
+
+ }
+
+ .btn1:hover{
+    background-color: #fff700;
+    color: black;
+}
